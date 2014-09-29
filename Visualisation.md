@@ -3,13 +3,11 @@ The web interface consists of a series of .php pages located on the Raspberry-Pi
 
 For example:
 
-
-`begin_article('Living room','living.measurements.temperature');`
-
-`    begin_collapsible();`
-`        begin_group(2);`
-`              add_light(living.lights.dining_table);`
-`              add_light(living.lights.tv);`
-`          end_group();`
-`      end_collapsible();`
-`end_article();`
+    begin_article('Living room','living.measurements.temperature');
+        begin_collapsible();
+            begin_group(2);
+                add_light(living.lights.dining_table);
+                add_light(living.lights.tv);
+            end_group();
+         end_collapsible();
+     end_article();`
