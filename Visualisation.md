@@ -14,3 +14,4 @@ begin_article('Living room','living.measurements.temperature');
 end_article();`
 ```
 Will become something like this:
+![Screenshot](https://raw.githubusercontent.com/BrechtBa/knxcontrol/master/data/Screenshots/example.png)
