@@ -1,6 +1,11 @@
 Welcome to the knxcontrol wiki!
 
+In search for an affordable way to visually control my home automation KNX installation using tablets and smartphones I came accros the combination of SmartHome.py and SmartVisu. Very soon however I wanted to extend the functionality beyond their standard features to include Alarms, Permanent data monitoring and User permissions.
+The current project has predefined logics added to SmartHome.py and contains a visualisation with similar looks as SmartVisu but a very different set-up.
 
+The goal of the project is to have an open source, user friendly control system for a domestic building, including a Model Predictive Control algorithm to control shading, heating and ventilation based on weather and energy price predictions should energy prices become variable in the near future.
+
+ 
 The following steps will take you through the installation and configuration of KNXControl.
 
 * [Installation](https://github.com/BrechtBa/knxcontrol/wiki/Installation)
