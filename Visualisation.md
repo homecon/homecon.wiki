@@ -3,6 +3,27 @@ The web interface consists of a series of .php pages located on the Raspberry-Pi
 
 For example:
 
+A menu consisting of:
+```
+begin_menu();
+
+	begin_menu_collapsible("Central","central");
+		add_menu_item("Light","central_light","light_light.png");
+		add_menu_item("Shading","central_shading","fts_sunblind.png");
+		add_menu_item("Indoor climate","central_indoor","sani_heating.png");
+		add_menu_item("Weather","central_weather","weather_cloudy_light.png");
+		add_menu_item("Energy","central_energy","measure_power_meter.png");
+	end_menu_collapsible();
+	
+	begin_menu_collapsible("First Floor","firstfloor");
+		add_menu_item("Living","firstfloor_living","scene_livingroom.png");
+		add_menu_item("Hallway","firstfloor_hallway","scene_hall.png");
+	end_menu_collapsible();
+	
+end_menu();	
+```
+
+and an article with the following code:
 ```
 begin_article('Living room','living.measurements.temperature');
     begin_collapsible();
@@ -13,5 +34,6 @@ begin_article('Living room','living.measurements.temperature');
     end_collapsible();
 end_article();`
 ```
+
 Will become something like this:
 ![Screenshot](https://raw.githubusercontent.com/BrechtBa/knxcontrol/master/data/Screenshots/example.png)
