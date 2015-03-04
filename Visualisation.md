@@ -10,4 +10,6 @@ In the PageBuilder section you can add menu sections, pages, page headers, page 
 The JSON representation can also be exported to your local machine or imported from your computer to enable remote preparation of layouts and passing of layouts.
 
 Below are some screenshots of the PageBuilder and the result
+![Screenshot](https://raw.githubusercontent.com/BrechtBa/knxcontrol/master/data/Screenshots/pagebuilder.png)
+![Screenshot](https://raw.githubusercontent.com/BrechtBa/knxcontrol/master/data/Screenshots/pagebuilder_widget.png)
 ![Screenshot](https://raw.githubusercontent.com/BrechtBa/knxcontrol/master/data/Screenshots/example.png)
