@@ -1,5 +1,5 @@
 # Documentation
-## Item structure
+## Items
 Items are structured as either general or belonging to a specific room.
 The general items are grouped in the file `knxcontrol.conf`. This contains general information, like mysql data, information about the building geometry, information about the systems present or around the building, and general measurement items required for the standard logics.
 
